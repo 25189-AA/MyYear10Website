@@ -24,7 +24,7 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
-    color: white;
+    color: red;
     text-align: center;
     position: relative;
 }
@@ -75,7 +75,7 @@ img {
 /* Styling for a footer section to take a bit of spcae at the bottom of the page */
 .footer{
     background-color: rgb(209, 216, 221);
-    color: white;
+    color: black;
     text-align: right;
     padding: 3em 3em;
 }
